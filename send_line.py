@@ -15,10 +15,31 @@ token = os.environ["LINE_CHANNEL_TOKEN"]
 to = os.environ.get("LINE_USER_ID", "").strip()
 caption, files = sys.argv[1], sys.argv[2:]
 
+carousel = "--carousel" in files
+files = [f for f in files if f != "--carousel"]
 msgs = [{"type": "text", "text": caption}]
-for f in files:
-    url = base + f.replace(os.sep, "/")
-    msgs.append({"type": "image", "originalContentUrl": url, "previewImageUrl": url})
+if carousel:
+    # one Flex carousel message: swipe through images; arg form "path|label"
+    bubbles = []
+    for f in files:
+        path, _, label = f.partition("|")
+        url = base + path.replace(os.sep, "/")
+        bubbles.append({
+            "type": "bubble", "size": "giga",
+            "header": {"type": "box", "layout": "vertical", "paddingAll": "10px",
+                       "contents": [{"type": "text", "text": label or path, "weight": "bold",
+                                     "size": "lg", "align": "center"}]},
+            "hero": {"type": "image", "url": url, "size": "full", "aspectMode": "fit",
+                     "aspectRatio": "893:1110", "action": {"type": "uri", "uri": url}},
+            "footer": {"type": "box", "layout": "vertical", "contents": [
+                {"type": "button", "style": "link", "height": "sm",
+                 "action": {"type": "uri", "label": "เปิดดูภาพเต็ม", "uri": url}}]},
+        })
+    msgs = [{"type": "flex", "altText": caption, "contents": {"type": "carousel", "contents": bubbles}}]
+else:
+    for f in files:
+        url = base + f.replace(os.sep, "/")
+        msgs.append({"type": "image", "originalContentUrl": url, "previewImageUrl": url})
 if len(msgs) > 5:
     sys.exit("LINE allows at most 5 messages per push")
 

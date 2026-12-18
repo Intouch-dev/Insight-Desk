@@ -17,5 +17,7 @@ jobs:
           LINE_CHANNEL_TOKEN: ${{ secrets.LINE_CHANNEL_TOKEN }}
           LINE_USER_ID: ${{ inputs.target == 'self' && secrets.LINE_USER_ID || '' }}
         run: |
-          python3 send_line.py "🧪 ทดสอบ Insight Desk: สกิล AI ประจำสัปดาห์ (ฉบับร่าง 18 ธ.ค.)" \
-            images/2026-12-18-1-trending.png images/2026-12-18-2-new.png images/2026-12-18-3-popular.png
+          python3 send_line.py "สกิล AI ประจำสัปดาห์ (ฉบับร่าง 18 ธ.ค.)" --carousel \
+            "images/2026-12-18-1-trending.png|🔥 กระแส" \
+            "images/2026-12-18-2-new.png|🆕 หน้าใหม่" \
+            "images/2026-12-18-3-popular.png|🏆 ยอดนิยม"
