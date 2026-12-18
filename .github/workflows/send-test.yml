@@ -1,6 +1,12 @@
 name: Send test to LINE
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        description: "self = only me (test), everyone = broadcast to all friends"
+        type: choice
+        options: [self, everyone]
+        default: self
 jobs:
   send:
     runs-on: ubuntu-latest
@@ -9,7 +15,7 @@ jobs:
       - name: Push test message
         env:
           LINE_CHANNEL_TOKEN: ${{ secrets.LINE_CHANNEL_TOKEN }}
-          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+          LINE_USER_ID: ${{ inputs.target == 'self' && secrets.LINE_USER_ID || '' }}
         run: |
           python3 send_line.py "🧪 ทดสอบ Insight Desk: สกิล AI ประจำสัปดาห์ (ฉบับร่าง 18 ธ.ค.)" \
             images/2026-12-18-1-trending.png images/2026-12-18-2-new.png images/2026-12-18-3-popular.png

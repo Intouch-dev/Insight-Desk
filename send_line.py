@@ -1,6 +1,7 @@
 """Send a text + images to LINE through the Messaging API (push message).
 
-Env: LINE_CHANNEL_TOKEN, LINE_USER_ID (user or group ID; secrets, never commit)
+Env: LINE_CHANNEL_TOKEN (secret). LINE_USER_ID optional: if set -> push to that user only (test);
+if empty -> broadcast to everyone who added the bot. Never commit secrets.
 Usage: python send_line.py "caption" images/a.png images/b.png ...
 Images must already be pushed to the public repo: LINE fetches them by URL.
 """
@@ -11,7 +12,7 @@ branch = os.environ.get("GITHUB_REF_NAME", "main")
 base = f"https://raw.githubusercontent.com/{repo}/{branch}/"
 
 token = os.environ["LINE_CHANNEL_TOKEN"]
-to = os.environ["LINE_USER_ID"]
+to = os.environ.get("LINE_USER_ID", "").strip()
 caption, files = sys.argv[1], sys.argv[2:]
 
 msgs = [{"type": "text", "text": caption}]
@@ -21,9 +22,13 @@ for f in files:
 if len(msgs) > 5:
     sys.exit("LINE allows at most 5 messages per push")
 
+if to:
+    url_api, body = "https://api.line.me/v2/bot/message/push", {"to": to, "messages": msgs}
+else:
+    url_api, body = "https://api.line.me/v2/bot/message/broadcast", {"messages": msgs}
 req = urllib.request.Request(
-    "https://api.line.me/v2/bot/message/push",
-    data=json.dumps({"to": to, "messages": msgs}).encode(),
+    url_api,
+    data=json.dumps(body).encode(),
     headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"},
 )
 try:
