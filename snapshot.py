@@ -38,6 +38,7 @@ for name in open("data/seed.txt").read().split():
     if name not in out:
         r = get("https://api.github.com/repos/" + name)
         if r and "full_name" in r: add(r)
+os.makedirs("data/stars", exist_ok=True)
 day = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 json.dump(out, open(f"data/stars/{day}.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print(day, len(out), "repos")
