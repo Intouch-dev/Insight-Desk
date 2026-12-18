@@ -1,0 +1,20 @@
+name: Daily star snapshot
+on:
+  schedule:
+    - cron: "5 17 * * *"   # 00:05 Bangkok
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 snapshot.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name "insight-desk-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/stars
+          git commit -m "star snapshot $(date -u +%F)" || exit 0
+          git pull --rebase origin main && git push

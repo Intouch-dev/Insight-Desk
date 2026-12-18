@@ -1,0 +1,27 @@
+name: Send digest to LINE
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "everyone = broadcast, self = only my LINE_USER_ID"
+        type: choice
+        options: [everyone, self]
+        default: everyone
+      caption:
+        description: "text message"
+        required: true
+      files:
+        description: "space-separated image paths already pushed to main"
+        required: true
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send
+        env:
+          LINE_CHANNEL_TOKEN: ${{ secrets.LINE_CHANNEL_TOKEN }}
+          LINE_USER_ID: ${{ inputs.target == 'self' && secrets.LINE_USER_ID || '' }}
+          CAPTION: ${{ inputs.caption }}
+          FILES: ${{ inputs.files }}
+        run: python3 send_line.py "$CAPTION" $FILES
