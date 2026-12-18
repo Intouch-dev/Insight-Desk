@@ -38,8 +38,10 @@ if carousel:
     msgs = [{"type": "flex", "altText": caption, "contents": {"type": "carousel", "contents": bubbles}}]
 else:
     for f in files:
-        url = base + f.replace(os.sep, "/")
-        msgs.append({"type": "image", "originalContentUrl": url, "previewImageUrl": url})
+        path, _, prev = f.partition("|")  # optional "path|preview_path"
+        url = base + path.replace(os.sep, "/")
+        purl = base + prev.replace(os.sep, "/") if prev else url
+        msgs.append({"type": "image", "originalContentUrl": url, "previewImageUrl": purl})
 if len(msgs) > 5:
     sys.exit("LINE allows at most 5 messages per push")
 

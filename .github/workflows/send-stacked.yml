@@ -1,0 +1,21 @@
+name: Send stacked single image to LINE
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "self = only me (test), everyone = broadcast to all friends"
+        type: choice
+        options: [self, everyone]
+        default: self
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push stacked image
+        env:
+          LINE_CHANNEL_TOKEN: ${{ secrets.LINE_CHANNEL_TOKEN }}
+          LINE_USER_ID: ${{ inputs.target == 'self' && secrets.LINE_USER_ID || '' }}
+        run: |
+          python3 send_line.py "📊 สกิล AI ประจำสัปดาห์ (ฉบับร่าง 18 ธ.ค.) กดที่รูปเพื่อดูเต็ม" \
+            "images/2026-12-18-all.png|images/2026-12-18-all-preview.jpg"
