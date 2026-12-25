@@ -1,0 +1,1600 @@
+{
+ "latest": "2026-12-24",
+ "compared_with": "2026-12-18",
+ "gained": [
+  {
+   "name": "stablyai/orca",
+   "stars": 210606,
+   "forks": 13669,
+   "created": "2026-03-17",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "gained": 16301,
+   "start": 194305,
+   "pct": 8.4
+  },
+  {
+   "name": "Leonxlnx/cinetic",
+   "stars": 12278,
+   "forks": 764,
+   "created": "2026-09-28",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "gained": 8416,
+   "start": 3862,
+   "pct": 217.9
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 110885,
+   "forks": 18340,
+   "created": "2026-02-08",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "gained": 6069,
+   "start": 104816,
+   "pct": 5.8
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 509867,
+   "forks": 121300,
+   "created": "2026-04-14",
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "gained": 5980,
+   "start": 503887,
+   "pct": 1.2
+  },
+  {
+   "name": "PopostAI/popost",
+   "stars": 10566,
+   "forks": 631,
+   "created": "2026-11-19",
+   "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including",
+   "gained": 5935,
+   "start": 4631,
+   "pct": 128.2
+  },
+  {
+   "name": "mattpocock/skills",
+   "stars": 356879,
+   "forks": 30216,
+   "created": "2026-02-03",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "gained": 4941,
+   "start": 351938,
+   "pct": 1.4
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 169871,
+   "forks": 17702,
+   "created": "2025-11-30",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "gained": 4531,
+   "start": 165340,
+   "pct": 2.7
+  },
+  {
+   "name": "affaan-m/ECC",
+   "stars": 328029,
+   "forks": 47824,
+   "created": "2026-01-18",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "gained": 3339,
+   "start": 324690,
+   "pct": 1.0
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "stars": 219274,
+   "forks": 12981,
+   "created": "2026-06-12",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "gained": 3302,
+   "start": 215972,
+   "pct": 1.5
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 113388,
+   "forks": 10710,
+   "created": "2026-03-10",
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "gained": 3298,
+   "start": 110090,
+   "pct": 3.0
+  },
+  {
+   "name": "sickn33/agentic-awesome-skills",
+   "stars": 54904,
+   "forks": 7847,
+   "created": "2026-01-14",
+   "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "gained": 3161,
+   "start": 51743,
+   "pct": 6.1
+  },
+  {
+   "name": "MengTo/Skills",
+   "stars": 13884,
+   "forks": 1444,
+   "created": "2026-02-03",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "gained": 3004,
+   "start": 10880,
+   "pct": 27.6
+  },
+  {
+   "name": "obra/superpowers",
+   "stars": 343290,
+   "forks": 30391,
+   "created": "2025-10-09",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "gained": 2909,
+   "start": 340381,
+   "pct": 0.9
+  },
+  {
+   "name": "ruvnet/RuView",
+   "stars": 110365,
+   "forks": 14208,
+   "created": "2025-06-07",
+   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "gained": 2656,
+   "start": 107709,
+   "pct": 2.5
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "stars": 6165,
+   "forks": 979,
+   "created": "2026-12-06",
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An",
+   "gained": 2577,
+   "start": 3588,
+   "pct": 71.8
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": 130575,
+   "forks": 7985,
+   "created": "2025-11-16",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "gained": 2461,
+   "start": 128114,
+   "pct": 1.9
+  },
+  {
+   "name": "anthropics/skills",
+   "stars": 211826,
+   "forks": 24698,
+   "created": "2025-09-22",
+   "desc": "Public repository for Agent Skills",
+   "gained": 2404,
+   "start": 209422,
+   "pct": 1.1
+  },
+  {
+   "name": "Leonxlnx/taste-skill",
+   "stars": 133258,
+   "forks": 9062,
+   "created": "2026-02-19",
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "gained": 2284,
+   "start": 130974,
+   "pct": 1.7
+  },
+  {
+   "name": "shanraisshan/claude-code-best-practice",
+   "stars": 75660,
+   "forks": 7322,
+   "created": "2025-10-31",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "gained": 2244,
+   "start": 73416,
+   "pct": 3.1
+  },
+  {
+   "name": "Graphify-Labs/graphify",
+   "stars": 164657,
+   "forks": 15910,
+   "created": "2026-04-03",
+   "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
+   "gained": 2222,
+   "start": 162435,
+   "pct": 1.4
+  },
+  {
+   "name": "lemomo-ai/lemo-opuscar",
+   "stars": 32954,
+   "forks": 4370,
+   "created": "2026-09-26",
+   "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le",
+   "gained": 2101,
+   "start": 30853,
+   "pct": 6.8
+  },
+  {
+   "name": "blader/humanizer",
+   "stars": 84172,
+   "forks": 6705,
+   "created": "2026-01-18",
+   "desc": "Agent skill that removes signs of AI-generated writing from text",
+   "gained": 2025,
+   "start": 82147,
+   "pct": 2.5
+  },
+  {
+   "name": "RinDig/icm-architect",
+   "stars": 15309,
+   "forks": 1297,
+   "created": "2026-07-18",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "gained": 1879,
+   "start": 13430,
+   "pct": 14.0
+  },
+  {
+   "name": "mksglu/context-mode",
+   "stars": 44318,
+   "forks": 2920,
+   "created": "2026-02-23",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+   "gained": 1845,
+   "start": 42473,
+   "pct": 4.3
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 9661,
+   "forks": 629,
+   "created": "2026-11-23",
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "gained": 1800,
+   "start": 7861,
+   "pct": 22.9
+  },
+  {
+   "name": "tt-a1i/archify",
+   "stars": 113892,
+   "forks": 7819,
+   "created": "2026-04-15",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+   "gained": 1760,
+   "start": 112132,
+   "pct": 1.6
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "stars": 275966,
+   "forks": 63285,
+   "created": "2025-07-22",
+   "desc": "The agent that grows with you",
+   "gained": 1742,
+   "start": 274224,
+   "pct": 0.6
+  },
+  {
+   "name": "yetone/magpie",
+   "stars": 51955,
+   "forks": 4956,
+   "created": "2026-09-23",
+   "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "gained": 1733,
+   "start": 50222,
+   "pct": 3.5
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "stars": 87340,
+   "forks": 7767,
+   "created": "2026-01-23",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "gained": 1711,
+   "start": 85629,
+   "pct": 2.0
+  },
+  {
+   "name": "google-gemini/gemini-skills",
+   "stars": 8045,
+   "forks": 793,
+   "created": "2026-02-06",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "gained": 1519,
+   "start": 6526,
+   "pct": 23.3
+  },
+  {
+   "name": "JuneYaooo/rea-video",
+   "stars": 21640,
+   "forks": 3025,
+   "created": "2026-10-29",
+   "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+   "gained": 1491,
+   "start": 20149,
+   "pct": 7.4
+  },
+  {
+   "name": "Panniantong/Agent-Reach",
+   "stars": 123418,
+   "forks": 11226,
+   "created": "2026-02-24",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "gained": 1490,
+   "start": 121928,
+   "pct": 1.2
+  },
+  {
+   "name": "ersinkoc/phonebox",
+   "stars": 19607,
+   "forks": 1879,
+   "created": "2026-11-07",
+   "desc": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and au",
+   "gained": 1477,
+   "start": 18130,
+   "pct": 8.1
+  },
+  {
+   "name": "gamedev-skills/awesome-gamedev-agent-skills",
+   "stars": 17830,
+   "forks": 1939,
+   "created": "2026-06-24",
+   "desc": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what you",
+   "gained": 1447,
+   "start": 16383,
+   "pct": 8.8
+  },
+  {
+   "name": "farion1231/cc-switch",
+   "stars": 163782,
+   "forks": 10612,
+   "created": "2025-08-04",
+   "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+   "gained": 1401,
+   "start": 162381,
+   "pct": 0.9
+  },
+  {
+   "name": "emilkowalski/skills",
+   "stars": 67940,
+   "forks": 4147,
+   "created": "2026-03-16",
+   "desc": "Skills for Designers and Engineers.",
+   "gained": 1331,
+   "start": 66609,
+   "pct": 2.0
+  },
+  {
+   "name": "TiElixir/blender-anything",
+   "stars": 2173,
+   "forks": 171,
+   "created": "2026-12-16",
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "gained": 1311,
+   "start": 862,
+   "pct": 152.1
+  },
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "stars": 40755,
+   "forks": 3529,
+   "created": "2026-05-05",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+   "gained": 1306,
+   "start": 39449,
+   "pct": 3.3
+  },
+  {
+   "name": "SnailSploit/Claude-Red",
+   "stars": 13535,
+   "forks": 1964,
+   "created": "2026-03-04",
+   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a spec",
+   "gained": 1297,
+   "start": 12238,
+   "pct": 10.6
+  },
+  {
+   "name": "cheaper-inference/OmniRoute",
+   "stars": 96148,
+   "forks": 15392,
+   "created": "2026-02-13",
+   "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a",
+   "gained": 1296,
+   "start": 94852,
+   "pct": 1.4
+  }
+ ],
+ "pct": [
+  {
+   "name": "hridaya423/kelvin",
+   "stars": 1060,
+   "forks": 108,
+   "created": "2026-12-03",
+   "desc": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+   "gained": 753,
+   "start": 307,
+   "pct": 245.3
+  },
+  {
+   "name": "Leonxlnx/cinetic",
+   "stars": 12278,
+   "forks": 764,
+   "created": "2026-09-28",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "gained": 8416,
+   "start": 3862,
+   "pct": 217.9
+  },
+  {
+   "name": "TiElixir/blender-anything",
+   "stars": 2173,
+   "forks": 171,
+   "created": "2026-12-16",
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "gained": 1311,
+   "start": 862,
+   "pct": 152.1
+  },
+  {
+   "name": "PopostAI/popost",
+   "stars": 10566,
+   "forks": 631,
+   "created": "2026-11-19",
+   "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including",
+   "gained": 5935,
+   "start": 4631,
+   "pct": 128.2
+  },
+  {
+   "name": "xuliang2024/lowb",
+   "stars": 1135,
+   "forks": 129,
+   "created": "2026-12-16",
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+   "gained": 619,
+   "start": 516,
+   "pct": 120.0
+  },
+  {
+   "name": "mirabase/mirabase",
+   "stars": 1446,
+   "forks": 93,
+   "created": "2026-12-07",
+   "desc": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
+   "gained": 778,
+   "start": 668,
+   "pct": 116.5
+  },
+  {
+   "name": "crispens/fanqiecli",
+   "stars": 898,
+   "forks": 101,
+   "created": "2026-12-13",
+   "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+   "gained": 436,
+   "start": 462,
+   "pct": 94.4
+  },
+  {
+   "name": "clipy-recorder/claude-watch-video",
+   "stars": 827,
+   "forks": 3,
+   "created": "2026-12-06",
+   "desc": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
+   "gained": 351,
+   "start": 476,
+   "pct": 73.7
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "stars": 6165,
+   "forks": 979,
+   "created": "2026-12-06",
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An",
+   "gained": 2577,
+   "start": 3588,
+   "pct": 71.8
+  },
+  {
+   "name": "nexu-io/opentv",
+   "stars": 2457,
+   "forks": 486,
+   "created": "2026-12-14",
+   "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+   "gained": 1013,
+   "start": 1444,
+   "pct": 70.2
+  },
+  {
+   "name": "clipy-recorder/video-to-markdown",
+   "stars": 836,
+   "forks": 659,
+   "created": "2026-12-06",
+   "desc": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+   "gained": 340,
+   "start": 496,
+   "pct": 68.5
+  },
+  {
+   "name": "clipy-recorder/codex-screen-recorder",
+   "stars": 789,
+   "forks": 0,
+   "created": "2026-12-06",
+   "desc": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+   "gained": 317,
+   "start": 472,
+   "pct": 67.2
+  },
+  {
+   "name": "NVlabs/nanolize",
+   "stars": 2467,
+   "forks": 169,
+   "created": "2026-12-04",
+   "desc": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+   "gained": 989,
+   "start": 1478,
+   "pct": 66.9
+  },
+  {
+   "name": "clipy-recorder/claude-code-screen-recorder",
+   "stars": 847,
+   "forks": 1,
+   "created": "2026-12-06",
+   "desc": "Screen recorder for Claude Code: show Claude your screen and talk it through. One-command setup for a Record button, /record and /watch. Open source, powered by Clipy.",
+   "gained": 328,
+   "start": 519,
+   "pct": 63.2
+  },
+  {
+   "name": "Prithvi-Web/cinematic-city-blender",
+   "stars": 546,
+   "forks": 46,
+   "created": "2026-12-16",
+   "desc": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+   "gained": 209,
+   "start": 337,
+   "pct": 62.0
+  },
+  {
+   "name": "daugf2527/maiyulao-cad",
+   "stars": 777,
+   "forks": 119,
+   "created": "2026-12-09",
+   "desc": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win",
+   "gained": 266,
+   "start": 511,
+   "pct": 52.1
+  },
+  {
+   "name": "ihou/DiffCode",
+   "stars": 445,
+   "forks": 55,
+   "created": "2026-11-14",
+   "desc": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (about 5 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding a",
+   "gained": 142,
+   "start": 303,
+   "pct": 46.9
+  },
+  {
+   "name": "A7s-AI/a7s-builder",
+   "stars": 866,
+   "forks": 383,
+   "created": "2026-12-14",
+   "desc": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+   "gained": 272,
+   "start": 594,
+   "pct": 45.8
+  },
+  {
+   "name": "O2eg/prompt-and-agent-engineering",
+   "stars": 1447,
+   "forks": 17,
+   "created": "2026-12-10",
+   "desc": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+   "gained": 437,
+   "start": 1010,
+   "pct": 43.3
+  },
+  {
+   "name": "JJordan0C/owlr-ai",
+   "stars": 1253,
+   "forks": 50,
+   "created": "2026-12-07",
+   "desc": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+   "gained": 372,
+   "start": 881,
+   "pct": 42.2
+  },
+  {
+   "name": "flowith-ai/awesome-gpt-6.3-astra",
+   "stars": 1024,
+   "forks": 107,
+   "created": "2026-12-12",
+   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "gained": 298,
+   "start": 726,
+   "pct": 41.0
+  },
+  {
+   "name": "laSenu/roblox-in-this-town",
+   "stars": 462,
+   "forks": 102,
+   "created": "2026-11-20",
+   "desc": "Free Claude skill for viral Roblox story shorts (\"In this town, ...\"): the foundation, measured rules, a style menu and ~75 solved pitfalls.",
+   "gained": 133,
+   "start": 329,
+   "pct": 40.4
+  },
+  {
+   "name": "bubugx/lumo",
+   "stars": 761,
+   "forks": 46,
+   "created": "2026-12-08",
+   "desc": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+   "gained": 193,
+   "start": 568,
+   "pct": 34.0
+  },
+  {
+   "name": "aicodedecode/awesome-muse-skills",
+   "stars": 715,
+   "forks": 126,
+   "created": "2026-09-26",
+   "desc": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents. ",
+   "gained": 181,
+   "start": 534,
+   "pct": 33.9
+  },
+  {
+   "name": "CharlieDreemur/Anyone3D",
+   "stars": 428,
+   "forks": 43,
+   "created": "2026-12-15",
+   "desc": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+   "gained": 105,
+   "start": 323,
+   "pct": 32.5
+  },
+  {
+   "name": "zhenbai123/GPT-code-video-skills",
+   "stars": 1455,
+   "forks": 181,
+   "created": "2026-12-12",
+   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演",
+   "gained": 337,
+   "start": 1118,
+   "pct": 30.1
+  },
+  {
+   "name": "sherwinvishesh/clara",
+   "stars": 1385,
+   "forks": 167,
+   "created": "2026-11-26",
+   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "gained": 319,
+   "start": 1066,
+   "pct": 29.9
+  },
+  {
+   "name": "clipy-recorder/clipy",
+   "stars": 5370,
+   "forks": 5084,
+   "created": "2026-11-22",
+   "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+   "gained": 1226,
+   "start": 4144,
+   "pct": 29.6
+  },
+  {
+   "name": "Jonnyhlkw/muse-xkit",
+   "stars": 671,
+   "forks": 73,
+   "created": "2026-12-10",
+   "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "gained": 153,
+   "start": 518,
+   "pct": 29.5
+  },
+  {
+   "name": "brianlee0113/hire-your-mck",
+   "stars": 2181,
+   "forks": 302,
+   "created": "2026-11-06",
+   "desc": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
+   "gained": 478,
+   "start": 1703,
+   "pct": 28.1
+  },
+  {
+   "name": "MengTo/Skills",
+   "stars": 13884,
+   "forks": 1444,
+   "created": "2026-02-03",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "gained": 3004,
+   "start": 10880,
+   "pct": 27.6
+  },
+  {
+   "name": "mankidev/antialgorithm",
+   "stars": 2259,
+   "forks": 154,
+   "created": "2026-11-14",
+   "desc": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+   "gained": 484,
+   "start": 1775,
+   "pct": 27.3
+  },
+  {
+   "name": "komako-workshop/stringers",
+   "stars": 2173,
+   "forks": 177,
+   "created": "2026-11-04",
+   "desc": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+   "gained": 457,
+   "start": 1716,
+   "pct": 26.6
+  },
+  {
+   "name": "lynote-ai/ai-study-agent",
+   "stars": 516,
+   "forks": 10,
+   "created": "2026-11-16",
+   "desc": "Lynote AI Study Agent is an open-source AI Tutor skill with table-driven permissions. See how 19 models respond when students ask to move an exam, erase their study history, or just give them the answ",
+   "gained": 108,
+   "start": 408,
+   "pct": 26.5
+  },
+  {
+   "name": "everyinfra/seo-skills",
+   "stars": 2217,
+   "forks": 29,
+   "created": "2026-09-28",
+   "desc": "Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools)",
+   "gained": 456,
+   "start": 1761,
+   "pct": 25.9
+  },
+  {
+   "name": "ardia-browser/ardia",
+   "stars": 5947,
+   "forks": 732,
+   "created": "2026-06-19",
+   "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+   "gained": 1182,
+   "start": 4765,
+   "pct": 24.8
+  },
+  {
+   "name": "mikutyan4/P-Accept",
+   "stars": 1691,
+   "forks": 100,
+   "created": "2026-12-08",
+   "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Code",
+   "gained": 328,
+   "start": 1363,
+   "pct": 24.1
+  },
+  {
+   "name": "google-gemini/gemini-skills",
+   "stars": 8045,
+   "forks": 793,
+   "created": "2026-02-06",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "gained": 1519,
+   "start": 6526,
+   "pct": 23.3
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 9661,
+   "forks": 629,
+   "created": "2026-11-23",
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "gained": 1800,
+   "start": 7861,
+   "pct": 22.9
+  },
+  {
+   "name": "Aaryan1524/Visualize",
+   "stars": 2775,
+   "forks": 318,
+   "created": "2026-11-11",
+   "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+   "gained": 508,
+   "start": 2267,
+   "pct": 22.4
+  }
+ ],
+ "new": [
+  {
+   "name": "nexu-io/opengame",
+   "stars": 7632,
+   "forks": 1142,
+   "created": "2026-11-25",
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
+   "gained": 429,
+   "start": 7203,
+   "pct": 6.0
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "stars": 6165,
+   "forks": 979,
+   "created": "2026-12-06",
+   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An",
+   "gained": 2577,
+   "start": 3588,
+   "pct": 71.8
+  },
+  {
+   "name": "lymvista/DeskDive",
+   "stars": 6113,
+   "forks": 690,
+   "created": "2026-12-15",
+   "desc": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP."
+  },
+  {
+   "name": "Misakago/langcore-live2d-studio",
+   "stars": 4023,
+   "forks": 466,
+   "created": "2026-12-09",
+   "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+   "gained": 376,
+   "start": 3647,
+   "pct": 10.3
+  },
+  {
+   "name": "xikhar/pixelcore",
+   "stars": 3580,
+   "forks": 270,
+   "created": "2026-12-04",
+   "desc": "An Agent Skill for making pixel art games and animations",
+   "gained": 370,
+   "start": 3210,
+   "pct": 11.5
+  },
+  {
+   "name": "erkamyaman/sleepytoken",
+   "stars": 2673,
+   "forks": 247,
+   "created": "2026-12-08",
+   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "gained": 462,
+   "start": 2211,
+   "pct": 20.9
+  },
+  {
+   "name": "NVlabs/nanolize",
+   "stars": 2467,
+   "forks": 169,
+   "created": "2026-12-04",
+   "desc": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+   "gained": 989,
+   "start": 1478,
+   "pct": 66.9
+  },
+  {
+   "name": "nexu-io/opentv",
+   "stars": 2457,
+   "forks": 486,
+   "created": "2026-12-14",
+   "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+   "gained": 1013,
+   "start": 1444,
+   "pct": 70.2
+  },
+  {
+   "name": "TiElixir/blender-anything",
+   "stars": 2173,
+   "forks": 171,
+   "created": "2026-12-16",
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "gained": 1311,
+   "start": 862,
+   "pct": 152.1
+  },
+  {
+   "name": "EL4CTEO/rust-blender-mcp",
+   "stars": 1734,
+   "forks": 131,
+   "created": "2026-12-03",
+   "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+   "gained": 135,
+   "start": 1599,
+   "pct": 8.4
+  },
+  {
+   "name": "mikutyan4/P-Accept",
+   "stars": 1691,
+   "forks": 100,
+   "created": "2026-12-08",
+   "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Code",
+   "gained": 328,
+   "start": 1363,
+   "pct": 24.1
+  },
+  {
+   "name": "zhenbai123/GPT-code-video-skills",
+   "stars": 1455,
+   "forks": 181,
+   "created": "2026-12-12",
+   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演",
+   "gained": 337,
+   "start": 1118,
+   "pct": 30.1
+  },
+  {
+   "name": "mirabase/mirabase",
+   "stars": 1446,
+   "forks": 93,
+   "created": "2026-12-07",
+   "desc": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
+   "gained": 778,
+   "start": 668,
+   "pct": 116.5
+  },
+  {
+   "name": "chen9965/shift",
+   "stars": 1418,
+   "forks": 203,
+   "created": "2026-11-30",
+   "desc": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop."
+  },
+  {
+   "name": "maobao-ai/banana3-25d-parallax",
+   "stars": 1404,
+   "forks": 142,
+   "created": "2026-12-09",
+   "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+   "gained": 54,
+   "start": 1350,
+   "pct": 4.0
+  },
+  {
+   "name": "sherwinvishesh/clara",
+   "stars": 1385,
+   "forks": 167,
+   "created": "2026-11-26",
+   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "gained": 319,
+   "start": 1066,
+   "pct": 29.9
+  },
+  {
+   "name": "JJordan0C/owlr-ai",
+   "stars": 1253,
+   "forks": 50,
+   "created": "2026-12-07",
+   "desc": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+   "gained": 372,
+   "start": 881,
+   "pct": 42.2
+  },
+  {
+   "name": "Moh4696/inkworks-skill",
+   "stars": 1176,
+   "forks": 146,
+   "created": "2026-11-25",
+   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+   "gained": 120,
+   "start": 1056,
+   "pct": 11.4
+  },
+  {
+   "name": "xuliang2024/lowb",
+   "stars": 1135,
+   "forks": 129,
+   "created": "2026-12-16",
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+   "gained": 619,
+   "start": 516,
+   "pct": 120.0
+  },
+  {
+   "name": "Jaksenc/icon-design",
+   "stars": 1129,
+   "forks": 61,
+   "created": "2026-12-09",
+   "desc": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "gained": 132,
+   "start": 997,
+   "pct": 13.2
+  },
+  {
+   "name": "sherwinvishesh/Intelligent-Model-Router",
+   "stars": 1102,
+   "forks": 157,
+   "created": "2026-11-25",
+   "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+   "gained": 155,
+   "start": 947,
+   "pct": 16.4
+  },
+  {
+   "name": "hridaya423/kelvin",
+   "stars": 1060,
+   "forks": 108,
+   "created": "2026-12-03",
+   "desc": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+   "gained": 753,
+   "start": 307,
+   "pct": 245.3
+  },
+  {
+   "name": "adaptyteam/paywall-expert",
+   "stars": 1056,
+   "forks": 65,
+   "created": "2026-12-24",
+   "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+  },
+  {
+   "name": "flowith-ai/awesome-gpt-6.3-astra",
+   "stars": 1024,
+   "forks": 107,
+   "created": "2026-12-12",
+   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "gained": 298,
+   "start": 726,
+   "pct": 41.0
+  },
+  {
+   "name": "JamesDimachkie/make-the-film",
+   "stars": 1006,
+   "forks": 105,
+   "created": "2026-11-29",
+   "desc": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "gained": 84,
+   "start": 922,
+   "pct": 9.1
+  },
+  {
+   "name": "lumtekvn/lumreels",
+   "stars": 1000,
+   "forks": 299,
+   "created": "2026-11-27",
+   "desc": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C",
+   "gained": 73,
+   "start": 927,
+   "pct": 7.9
+  },
+  {
+   "name": "hejingzhouai/geminidock",
+   "stars": 991,
+   "forks": 130,
+   "created": "2026-12-12",
+   "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "gained": 84,
+   "start": 907,
+   "pct": 9.3
+  },
+  {
+   "name": "papapitufo/atlas",
+   "stars": 983,
+   "forks": 74,
+   "created": "2026-12-07",
+   "desc": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+   "gained": 69,
+   "start": 914,
+   "pct": 7.5
+  },
+  {
+   "name": "erkamyaman/rea-games",
+   "stars": 935,
+   "forks": 197,
+   "created": "2026-11-25",
+   "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+   "gained": 58,
+   "start": 877,
+   "pct": 6.6
+  },
+  {
+   "name": "crispens/fanqiecli",
+   "stars": 898,
+   "forks": 101,
+   "created": "2026-12-13",
+   "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+   "gained": 436,
+   "start": 462,
+   "pct": 94.4
+  },
+  {
+   "name": "A7s-AI/a7s-builder",
+   "stars": 866,
+   "forks": 383,
+   "created": "2026-12-14",
+   "desc": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+   "gained": 272,
+   "start": 594,
+   "pct": 45.8
+  },
+  {
+   "name": "clipy-recorder/video-to-markdown",
+   "stars": 836,
+   "forks": 659,
+   "created": "2026-12-06",
+   "desc": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+   "gained": 340,
+   "start": 496,
+   "pct": 68.5
+  },
+  {
+   "name": "daugf2527/maiyulao-cad",
+   "stars": 777,
+   "forks": 119,
+   "created": "2026-12-09",
+   "desc": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win",
+   "gained": 266,
+   "start": 511,
+   "pct": 52.1
+  },
+  {
+   "name": "bubugx/lumo",
+   "stars": 761,
+   "forks": 46,
+   "created": "2026-12-08",
+   "desc": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+   "gained": 193,
+   "start": 568,
+   "pct": 34.0
+  },
+  {
+   "name": "mocasus/unprompted",
+   "stars": 745,
+   "forks": 36,
+   "created": "2026-11-29",
+   "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+   "gained": 9,
+   "start": 736,
+   "pct": 1.2
+  },
+  {
+   "name": "binkljinokef/hyperframes",
+   "stars": 739,
+   "forks": 21,
+   "created": "2026-12-17",
+   "desc": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline."
+  },
+  {
+   "name": "hi-harness/hi-harness",
+   "stars": 686,
+   "forks": 127,
+   "created": "2026-11-30",
+   "desc": "Turn your harness into a personal agent that remembers your goals and proactively follows up.",
+   "gained": 113,
+   "start": 573,
+   "pct": 19.7
+  },
+  {
+   "name": "Intelfy-Co/virality-skills",
+   "stars": 673,
+   "forks": 46,
+   "created": "2026-12-11",
+   "desc": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+   "gained": 71,
+   "start": 602,
+   "pct": 11.8
+  },
+  {
+   "name": "Jonnyhlkw/muse-xkit",
+   "stars": 671,
+   "forks": 73,
+   "created": "2026-12-10",
+   "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "gained": 153,
+   "start": 518,
+   "pct": 29.5
+  },
+  {
+   "name": "sidharthrajaram/walle",
+   "stars": 655,
+   "forks": 61,
+   "created": "2026-12-01",
+   "desc": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+   "gained": 7,
+   "start": 648,
+   "pct": 1.1
+  }
+ ],
+ "popular": [
+  {
+   "name": "morluto/rea",
+   "stars": 509867,
+   "forks": 121300,
+   "created": "2026-04-14",
+   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "gained": 5980,
+   "start": 503887,
+   "pct": 1.2
+  },
+  {
+   "name": "mattpocock/skills",
+   "stars": 356879,
+   "forks": 30216,
+   "created": "2026-02-03",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "gained": 4941,
+   "start": 351938,
+   "pct": 1.4
+  },
+  {
+   "name": "obra/superpowers",
+   "stars": 343290,
+   "forks": 30391,
+   "created": "2025-10-09",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "gained": 2909,
+   "start": 340381,
+   "pct": 0.9
+  },
+  {
+   "name": "affaan-m/ECC",
+   "stars": 328029,
+   "forks": 47824,
+   "created": "2026-01-18",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "gained": 3339,
+   "start": 324690,
+   "pct": 1.0
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "stars": 275966,
+   "forks": 63285,
+   "created": "2025-07-22",
+   "desc": "The agent that grows with you",
+   "gained": 1742,
+   "start": 274224,
+   "pct": 0.6
+  },
+  {
+   "name": "multica-ai/andrej-karpathy-skills",
+   "stars": 243027,
+   "forks": 24187,
+   "created": "2026-01-27",
+   "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+   "gained": 1123,
+   "start": 241904,
+   "pct": 0.5
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "stars": 219274,
+   "forks": 12981,
+   "created": "2026-06-12",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "gained": 3302,
+   "start": 215972,
+   "pct": 1.5
+  },
+  {
+   "name": "anthropics/skills",
+   "stars": 211826,
+   "forks": 24698,
+   "created": "2025-09-22",
+   "desc": "Public repository for Agent Skills",
+   "gained": 2404,
+   "start": 209422,
+   "pct": 1.1
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 210606,
+   "forks": 13669,
+   "created": "2026-03-17",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "gained": 16301,
+   "start": 194305,
+   "pct": 8.4
+  },
+  {
+   "name": "msitarzewski/agency-agents",
+   "stars": 177856,
+   "forks": 29085,
+   "created": "2025-10-13",
+   "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, a",
+   "gained": 1041,
+   "start": 176815,
+   "pct": 0.6
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 169871,
+   "forks": 17702,
+   "created": "2025-11-30",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "gained": 4531,
+   "start": 165340,
+   "pct": 2.7
+  },
+  {
+   "name": "Graphify-Labs/graphify",
+   "stars": 164657,
+   "forks": 15910,
+   "created": "2026-04-03",
+   "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
+   "gained": 2222,
+   "start": 162435,
+   "pct": 1.4
+  },
+  {
+   "name": "farion1231/cc-switch",
+   "stars": 163782,
+   "forks": 10612,
+   "created": "2025-08-04",
+   "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+   "gained": 1401,
+   "start": 162381,
+   "pct": 0.9
+  },
+  {
+   "name": "Shubhamsaboo/awesome-llm-apps",
+   "stars": 149272,
+   "forks": 22039,
+   "created": "2024-04-29",
+   "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+   "gained": 774,
+   "start": 148498,
+   "pct": 0.5
+  },
+  {
+   "name": "garrytan/gstack",
+   "stars": 145665,
+   "forks": 21517,
+   "created": "2026-03-11",
+   "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "gained": 822,
+   "start": 144843,
+   "pct": 0.6
+  },
+  {
+   "name": "Leonxlnx/taste-skill",
+   "stars": 133258,
+   "forks": 9062,
+   "created": "2026-02-19",
+   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "gained": 2284,
+   "start": 130974,
+   "pct": 1.7
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": 130575,
+   "forks": 7985,
+   "created": "2025-11-16",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "gained": 2461,
+   "start": 128114,
+   "pct": 1.9
+  },
+  {
+   "name": "JuliusBrussee/caveman",
+   "stars": 128596,
+   "forks": 7526,
+   "created": "2026-04-04",
+   "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "gained": 1108,
+   "start": 127488,
+   "pct": 0.9
+  },
+  {
+   "name": "addyosmani/agent-skills",
+   "stars": 126611,
+   "forks": 13167,
+   "created": "2026-02-15",
+   "desc": "Production-grade engineering skills for AI coding agents.",
+   "gained": 985,
+   "start": 125626,
+   "pct": 0.8
+  },
+  {
+   "name": "paperclipai/paperclip",
+   "stars": 124158,
+   "forks": 20736,
+   "created": "2026-03-02",
+   "desc": "The open-source app everyone uses to manage agents at work",
+   "gained": 1248,
+   "start": 122910,
+   "pct": 1.0
+  },
+  {
+   "name": "thedotmack/claude-mem",
+   "stars": 124043,
+   "forks": 10953,
+   "created": "2025-08-31",
+   "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla",
+   "gained": 702,
+   "start": 123341,
+   "pct": 0.6
+  },
+  {
+   "name": "Panniantong/Agent-Reach",
+   "stars": 123418,
+   "forks": 11226,
+   "created": "2026-02-24",
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "gained": 1490,
+   "start": 121928,
+   "pct": 1.2
+  },
+  {
+   "name": "tt-a1i/archify",
+   "stars": 113892,
+   "forks": 7819,
+   "created": "2026-04-15",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+   "gained": 1760,
+   "start": 112132,
+   "pct": 1.6
+  },
+  {
+   "name": "nexu-io/open-design",
+   "stars": 113430,
+   "forks": 12681,
+   "created": "2026-04-28",
+   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
+   "gained": 715,
+   "start": 112715,
+   "pct": 0.6
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 113388,
+   "forks": 10710,
+   "created": "2026-03-10",
+   "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "gained": 3298,
+   "start": 110090,
+   "pct": 3.0
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 110885,
+   "forks": 18340,
+   "created": "2026-02-08",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "gained": 6069,
+   "start": 104816,
+   "pct": 5.8
+  },
+  {
+   "name": "ruvnet/RuView",
+   "stars": 110365,
+   "forks": 14208,
+   "created": "2025-06-07",
+   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "gained": 2656,
+   "start": 107709,
+   "pct": 2.5
+  },
+  {
+   "name": "KnowifyLab/Understand-Anything",
+   "stars": 97558,
+   "forks": 8269,
+   "created": "2026-03-15",
+   "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI,",
+   "gained": 611,
+   "start": 96947,
+   "pct": 0.6
+  },
+  {
+   "name": "cheaper-inference/OmniRoute",
+   "stars": 96148,
+   "forks": 15392,
+   "created": "2026-02-13",
+   "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a",
+   "gained": 1296,
+   "start": 94852,
+   "pct": 1.4
+  },
+  {
+   "name": "rtk-ai/rtk",
+   "stars": 91058,
+   "forks": 5922,
+   "created": "2026-01-22",
+   "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+   "gained": 762,
+   "start": 90296,
+   "pct": 0.8
+  },
+  {
+   "name": "career-ops-hq/career-ops",
+   "stars": 90487,
+   "forks": 16353,
+   "created": "2026-04-04",
+   "desc": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie",
+   "gained": 1127,
+   "start": 89360,
+   "pct": 1.3
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "stars": 90071,
+   "forks": 6214,
+   "created": "2026-06-18",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "gained": 1290,
+   "start": 88781,
+   "pct": 1.5
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "stars": 87340,
+   "forks": 7767,
+   "created": "2026-01-23",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "gained": 1711,
+   "start": 85629,
+   "pct": 2.0
+  },
+  {
+   "name": "ruvnet/ruflo",
+   "stars": 85133,
+   "forks": 9998,
+   "created": "2025-06-02",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa",
+   "gained": 456,
+   "start": 84677,
+   "pct": 0.5
+  },
+  {
+   "name": "blader/humanizer",
+   "stars": 84172,
+   "forks": 6705,
+   "created": "2026-01-18",
+   "desc": "Agent skill that removes signs of AI-generated writing from text",
+   "gained": 2025,
+   "start": 82147,
+   "pct": 2.5
+  },
+  {
+   "name": "cathrynlavery/diagram-design",
+   "stars": 83917,
+   "forks": 5672,
+   "created": "2026-04-16",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "gained": 1062,
+   "start": 82855,
+   "pct": 1.3
+  },
+  {
+   "name": "headroomlabs-ai/headroom",
+   "stars": 82551,
+   "forks": 6563,
+   "created": "2026-01-07",
+   "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+   "gained": 276,
+   "start": 82275,
+   "pct": 0.3
+  },
+  {
+   "name": "ComposioHQ/awesome-claude-skills",
+   "stars": 82194,
+   "forks": 10530,
+   "created": "2025-10-17",
+   "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+   "gained": 330,
+   "start": 81864,
+   "pct": 0.4
+  },
+  {
+   "name": "shareAI-lab/learn-claude-code",
+   "stars": 82000,
+   "forks": 13003,
+   "created": "2025-06-29",
+   "desc": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+   "gained": 187,
+   "start": 81813,
+   "pct": 0.2
+  },
+  {
+   "name": "ai-job-search-dev/ai-job-search",
+   "stars": 77040,
+   "forks": 24197,
+   "created": "2026-03-18",
+   "desc": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+   "gained": 502,
+   "start": 76538,
+   "pct": 0.7
+  }
+ ]
+}
